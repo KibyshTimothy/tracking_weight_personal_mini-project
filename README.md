@@ -4,7 +4,7 @@
 
 A lightweight, personal data pipeline that turns daily weight notes into an automated Excel-to-Python-to-Power BI workflow.
 
-![Dashboard for Tracking Weight Changes](images\weight_dashboard_capture.png)
+![Dashboard for Tracking Weight Changes](images/weight_dashboard_capture.png)
 
 ## Introduction & Problem
 

@@ -4,7 +4,7 @@
 
 Un pipeline de datos personal y liviano que transforma registros diarios de peso en un flujo automatizado de Excel → Python → Power BI.
 
-![Dashboard for Tracking Weight Changes](images\weight_dashboard_capture.png)
+![Dashboard for Tracking Weight Changes](images/weight_dashboard_capture.png)
 
 ## Introducción y Problema
 
